@@ -18,5 +18,5 @@ Nothing is public yet. A small pilot opens soon.
 
 - 🌐 [critwright.com](https://critwright.com)
 - 📺 [YouTube](https://youtube.com/@critwright)
-- 📰 Newsletter: *add your Substack link*
+- 📰 Newsletter: [Substack](https://critwright.substack.com/)
 - ✉️ hello@critwright.com
